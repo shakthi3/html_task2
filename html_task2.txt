@@ -1,0 +1,87 @@
+1. Understand the difference between block-level and inline elements. Practice examples with <div>, <p> (block) and <span>, <a> (inline).
+
+Block-level elements: 
+*The tags that start on a new line and take the full width of the webpage. They are mainly used to structure the page content.
+* Inside the block element does come inline element.
+
+Inline elements:
+*The tag only take the space required for their content and appear within a line of text.
+* Inside the Inline element doesn't come block element
+
+
+EXAMPLE:
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Block vs Inline</title>
+</head>
+<body>
+
+<div>
+  <p>This is a paragraph as block element.</p>
+</div>
+
+<p>
+  This is a <span>notes</span>.
+  Visit <a href="notes.com">Reference</a>.
+</p>
+
+</body>
+</html>
+
+
+2. Learn and practice basic tags: headings <h1>–<h6>, paragraph <p>, division <div>, and inline <span>. Create a sample page using them.
+
+
+<h1> – <h6>
+*Heading tags are used to display titles and subtitles.
+*<h1> is the largest heading, and <h6> is the smallest heading.
+
+<p>
+*The <p> tag is used to write a paragraph of text on a webpage.
+
+<div>
+*The <div> tag is a block-level container used to group elements together.
+
+Span <span>
+*The <span> tag is an inline container used to style or highlight a small part of text.
+
+
+PROGRAM:
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Basic HTML Tags</title>
+</head>
+<body>
+
+<header>
+<h1>Frontend</h1>
+</header>
+
+<div>
+<h2>About HTML</h2>
+</div>
+
+<main>
+<h3>Learning Basics</h3>
+<h4>Moderate HTML<h4>
+<h5>Advance HTML<h5>
+<h6>Real world project<h6>
+</main>
+
+
+<p>This is a <span>HTML</span> using span</p>
+<footer><a href="html.com">Reference</a></footer>
+
+</body>
+</html>
+
+
+
+
+
+
+
